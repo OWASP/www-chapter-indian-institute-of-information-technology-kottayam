@@ -19,7 +19,7 @@ meetup-group:
 
 Greetings Cybersecurity Enthusiasts!
 
-We are delighted to extend a warm welcome to you on the official webpage of IIIT-Kottayam. As a proud affiliate of the Open Web Application Security Project (OWASP), our commitment is unwavering in fostering a vibrant community of cybersecurity professionals and enthusiasts. We are united by a shared passion for securing web applications and advocating for the best practices in cybersecurity.
+We are delighted to extend a warm welcome to you on the official webpage of IIIT-Kottayam. As a proud affiliate of the Open Worldwide Application Security Project (OWASP), our commitment is unwavering in fostering a vibrant community of cybersecurity professionals and enthusiasts. We are united by a shared passion for securing web applications and advocating for the best practices in cybersecurity.
 
 At IIIT-K, our mission is unequivocal: to empower both individuals and organizations in the endeavor to build, maintain, and operate secure web applications. In the dynamic landscape of ever-evolving cyber threats, our community serves as a steadfast stronghold. We pride ourselves on being a nexus for knowledge-sharing, collaboration, and a hub for continuous learning.
 
